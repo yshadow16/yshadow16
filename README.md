@@ -2,7 +2,7 @@
 <a href="mailto:davigoulart.bastos@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="blank"></a>
 </p>
 
-<h1 align="left">👽Bem-vindo ao meu Github👽</h1>
+<h1 align="left">Bem-vindo ao meu Github</h1>
 
 ##
 
@@ -18,7 +18,7 @@
 
 ##
 
-<p align="left">🎓 Formado em Análise e Desenvolvimento de Sistemas...<br>📚 Estou aprendendo HTML5 e CSS3...<br>🎯 Minhas metas: aprender muito sobre programação...</p>
+<p align="left">🎓 Formado em Análise e Desenvolvimento de Sistemas...<br>📚 Estou aprendendo PHP...<br>🎯 Minhas metas: aprender muito sobre programação...</p>
 
 ##
 
